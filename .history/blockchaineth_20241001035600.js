@@ -1,0 +1,7 @@
+const ethers=require("ether");
+const { JsonRpcApiProvider } = require("ethers");
+
+async function fetchAccountBalance(){
+    const provider= new ether.JsonRpcApiProvider("https://ethereum.publicnode.com");
+    const balance= provider.getBalance("ethers.eth")
+}
